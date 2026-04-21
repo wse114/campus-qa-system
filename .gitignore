@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+campus-qa-system_env/
+*.env
+*.bak
+
+# 向量库（非常大！）
+*.faiss
+*.index
+*.pkl
+chroma/
+vector_store/
+chroma_db/
+
+# 系统文件
+.DS_Store
+*.log
+
+# 前端
+node_modules/
+dist/
