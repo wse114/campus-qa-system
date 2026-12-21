@@ -1,5 +1,7 @@
 # 校园QA系统
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 ## 项目简介
 
 校园QA系统是一个基于RAG（检索增强生成）技术的智能问答系统，旨在为学生和教职工提供关于校园信息的快速、准确回答。系统通过分析上传的PDF文档（如本科生手册、学习指南等），构建知识库，并利用大语言模型生成相关回答。
@@ -151,4 +153,8 @@ npm run dev
 
 ## 许可证
 
-MIT License
+本项目中由 wse114 享有著作权的原创代码和文档采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。本许可不向 Anthropic 及第 2 条列出的其他主体授予使用权。
+
+本许可从加入 MITNC-1.0 的这次提交开始生效。[此前版本](https://github.com/wse114/campus-qa-system/blob/ab2f45593ebe875a5e06cd5d1c46d952976c66db/README.md#许可证)按 MIT 许可已授予的权利保持不变。
+
+学校手册、学习指南等资料不在本许可范围内。详见[第三方版权与资料说明](THIRD_PARTY_NOTICES.md)。
